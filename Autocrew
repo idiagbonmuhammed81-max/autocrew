@@ -1,0 +1,5 @@
+autocrew/           ← GitHub repository root
+├── server.js       ← Backend code (Node.js + Express)
+├── package.json    ← Node.js dependencies
+└── public/         ← Frontend folder
+    └── index.html  ← Main landing page + dashboard UI
